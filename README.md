@@ -7,4 +7,4 @@ Arquivos de comunidade e perfil público da organização **AlphaTech**.
 - `ISSUE_TEMPLATE/`, `PULL_REQUEST_TEMPLATE.md` — templates padrão da org
 
 O perfil interno, visível apenas para membros, fica em
-[`alphatechma/.github-private`](https://github.com/alphatechma/.github-private).
+[`maistechtecnologia/.github-private`](https://github.com/maistechtecnologia/.github-private).
